@@ -1,355 +1,355 @@
 {
  "_info": "Top lagu di YouTube Music — total views GABUNGAN seluruh versi video resmi lagu di YouTube (YouTube Music memutar video resmi lagu, jadi jumlah views seluruh versinya adalah proksi putaran lagu). FIELD id = video YouTube resmi masing-masing versi (kanal BABYMONSTER/TREASURE/Mnet K-POP/THE FIRST TAKE/it's Live — judul + kanal tiap id diverifikasi lewat oEmbed YouTube saat dimasukkan). Kolektor GitHub Actions (collect_music.js) memperbarui views tiap id otomatis per jam via YouTube Data API videos.list. Aturan versi: M/V + video performa resmi (performance/exclusive/special, termasuk debut special) + THE FIRST TAKE + Band LIVE (it's Live) + panggung comeback/debut Mnet + versi Japanese M/V; video praktik dansa, making film & unggahan non-resmi tidak dihitung.",
- "updated": "2026-11-28",
- "captured": "2026-11-28",
+ "updated": "2026-11-29",
+ "captured": "2026-11-29",
  "rule": "M/V + video performa resmi + THE FIRST TAKE + Band LIVE (it's Live) + panggung comeback/debut Mnet (1 video) + versi Japanese M/V",
  "artists": {
   "babymonster": {
    "songs": [
     {
      "song": "DRIP",
-     "views": 740508208,
+     "views": 740797950,
      "n": 4,
      "parts": [
       {
        "title": "M/V",
-       "views": 425180569,
+       "views": 425296460,
        "id": "Zp-Jhuhq0bQ"
       },
       {
        "title": "Performance Video",
-       "views": 216063518,
+       "views": 216161571,
        "id": "cxhqqpVk65Q"
       },
       {
        "title": "Special Performance Video",
-       "views": 27221811,
+       "views": 27224129,
        "id": "IApenpQjcuI"
       },
       {
        "title": "THE FIRST TAKE",
-       "views": 72042310,
+       "views": 72115790,
        "id": "06mCrMgv0zY"
       }
      ]
     },
     {
      "song": "SHEESH",
-     "views": 710711406,
+     "views": 710800597,
      "n": 5,
      "parts": [
       {
        "title": "M/V",
-       "views": 427389383,
+       "views": 427439309,
        "id": "2wA_b6YHjqQ"
       },
       {
        "title": "Performance Video",
-       "views": 241210537,
+       "views": 241241273,
        "id": "kOanBE5Wg24"
       },
       {
        "title": "THE FIRST TAKE",
-       "views": 10313791,
+       "views": 10319926,
        "id": "O99aP4AvEF8"
       },
       {
        "title": "Band LIVE (it's Live)",
-       "views": 20694659,
+       "views": 20696213,
        "id": "FpOzMBwjSK0"
       },
       {
        "title": "Panggung debut Mnet M COUNTDOWN",
-       "views": 11103036,
+       "views": 11103876,
        "id": "DJN7Jr4FPeA"
       }
      ]
     },
     {
      "song": "WE GO UP",
-     "views": 458851571,
+     "views": 458943992,
      "n": 4,
      "parts": [
       {
        "title": "M/V",
-       "views": 230742006,
+       "views": 230777330,
        "id": "wlHwjkYpSr0"
       },
       {
        "title": "Exclusive Performance Video",
-       "views": 204295469,
+       "views": 204343754,
        "id": "o9V8HrgJgIg"
       },
       {
        "title": "THE FIRST TAKE",
-       "views": 16322634,
+       "views": 16329519,
        "id": "a0bc6Ownyt0"
       },
       {
        "title": "Panggung comeback Mnet M COUNTDOWN",
-       "views": 7491462,
+       "views": 7493389,
        "id": "9gh7Lt7tdj8"
       }
      ]
     },
     {
      "song": "FOREVER",
-     "views": 372894375,
+     "views": 372948135,
      "n": 4,
      "parts": [
       {
        "title": "M/V",
-       "views": 273432692,
+       "views": 273473968,
        "id": "eJCHKjt0MPw"
       },
       {
        "title": "Dance Performance Video",
-       "views": 77764705,
+       "views": 77774313,
        "id": "tDt7X6coxvs"
       },
       {
        "title": "Band LIVE (it's Live)",
-       "views": 16656034,
+       "views": 16658586,
        "id": "TQfC0xdpiw4"
       },
       {
        "title": "Panggung comeback Mnet M COUNTDOWN",
-       "views": 5040944,
+       "views": 5041268,
        "id": "AER_w-8HUMQ"
       }
      ]
     },
     {
      "song": "HOT SAUCE",
-     "views": 212820491,
+     "views": 212855210,
      "n": 3,
      "parts": [
       {
        "title": "M/V",
-       "views": 181406450,
+       "views": 181438673,
        "id": "xn8mQqz2xmM"
       },
       {
        "title": "Performance Video (M/V White ver.)",
-       "views": 27218605,
+       "views": 27220144,
        "id": "4iw45qO3OsE"
       },
       {
        "title": "Panggung comeback Mnet M COUNTDOWN",
-       "views": 4195436,
+       "views": 4196393,
        "id": "QQQLDjLufNo"
       }
      ]
     },
     {
      "song": "BATTER UP",
-     "views": 439179041,
+     "views": 439211096,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 354888682,
+       "views": 354912219,
        "id": "olDWm2veCrM"
       },
       {
        "title": "Dance Performance (Debut Special)",
-       "views": 84290359,
+       "views": 84298877,
        "id": "B17yoLxkbPA"
       }
      ]
     },
     {
      "song": "Stuck In The Middle",
-     "views": 142486053,
+     "views": 142492688,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 142486053,
+       "views": 142492688,
        "id": "GsV1i0QHi-o"
       }
      ]
     },
     {
      "song": "CLIK CLAK",
-     "views": 255717965,
+     "views": 255758173,
      "n": 3,
      "parts": [
       {
        "title": "M/V",
-       "views": 138736856,
+       "views": 138749036,
        "id": "o0oW3lPoOXM"
       },
       {
        "title": "Dance Performance Video",
-       "views": 85738833,
+       "views": 85760775,
        "id": "frV8cZ_yA_4"
       },
       {
        "title": "Special Performance Video",
-       "views": 31242276,
+       "views": 31248362,
        "id": "B1gDCOTpDzA"
       }
      ]
     },
     {
      "song": "Love In My Heart",
-     "views": 90570528,
+     "views": 90583658,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 90570528,
+       "views": 90583658,
        "id": "1kXLsrun51s"
       }
      ]
     },
     {
      "song": "Really Like You",
-     "views": 136057142,
+     "views": 136082203,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 136057142,
+       "views": 136082203,
        "id": "XShaIZs7J7M"
       }
      ]
     },
     {
      "song": "PSYCHO",
-     "views": 334614604,
+     "views": 334746001,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 237803468,
+       "views": 237914531,
        "id": "yd_uG3TtREs"
       },
       {
        "title": "Dance Performance Video",
-       "views": 96811136,
+       "views": 96831470,
        "id": "yAXnEHFKKaY"
       }
      ]
     },
     {
      "song": "SUPA DUPA LUV",
-     "views": 86356464,
+     "views": 86370919,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 86356464,
+       "views": 86370919,
        "id": "SbdOIdg2McI"
       }
      ]
     },
     {
      "song": "춤 (CHOOM)",
-     "views": 315943859,
+     "views": 316137874,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 214567857,
+       "views": 214713104,
        "id": "x3eqqoZPV_E"
       },
       {
        "title": "Dance Performance Video",
-       "views": 101376002,
+       "views": 101424770,
        "id": "wqSHogLRtJI"
       }
      ]
     },
     {
      "song": "SUGAR HONEY ICE TEA",
-     "views": 228206018,
+     "views": 228329451,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 154716312,
+       "views": 154815748,
        "id": "naoGk-Zjc1s"
       },
       {
        "title": "Dance Performance Video",
-       "views": 73489706,
+       "views": 73513703,
        "id": "SsuCimm5BIU"
       }
      ]
     },
     {
      "song": "I LIKE IT",
-     "views": 106805172,
+     "views": 106854050,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 106805172,
+       "views": 106854050,
        "id": "9cS2wv6AfHk"
       }
      ]
     },
     {
      "song": "MOON",
-     "views": 135205546,
+     "views": 135273938,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 94114420,
+       "views": 94167813,
        "id": "xXZwZ0DolJc"
       },
       {
        "title": "Dance Performance Video",
-       "views": 41091126,
+       "views": 41106125,
        "id": "LYbHsAsj6i8"
       }
      ]
     },
     {
      "song": "DESERVE",
-     "views": 124452200,
+     "views": 124587628,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 124452200,
+       "views": 124587628,
        "id": "oC6brLXQe4I"
       }
      ]
     },
     {
      "song": "LIKE THAT",
-     "views": 311885416,
+     "views": 311930626,
      "n": 2,
      "parts": [
       {
        "title": "Exclusive Performance Video",
-       "views": 258615880,
+       "views": 258657099,
        "id": "M8r3x4Re8-I"
       },
       {
        "title": "Dance Performance Video",
-       "views": 53269536,
+       "views": 53273527,
        "id": "gnJOBNz1q0A"
       }
      ]
     },
     {
      "song": "BILLIONAIRE",
-     "views": 239823625,
+     "views": 239868574,
      "n": 2,
      "parts": [
       {
        "title": "Exclusive Performance Video",
-       "views": 165516403,
+       "views": 165548360,
        "id": "Gz_yRl6703c"
       },
       {
        "title": "Dance Performance Video",
-       "views": 74307222,
+       "views": 74320214,
        "id": "MN2RlOy8y8k"
       }
      ]
@@ -360,349 +360,349 @@
    "songs": [
     {
      "song": "직진 (JIKJIN)",
-     "views": 178771416,
+     "views": 178778035,
      "n": 3,
      "parts": [
       {
        "title": "M/V",
-       "views": 155882457,
+       "views": 155888307,
        "id": "ZJaKdBBzUYk"
       },
       {
        "title": "Dance Performance Video",
-       "views": 18691952,
+       "views": 18692638,
        "id": "Q5SIYzCRRv4"
       },
       {
        "title": "Panggung comeback Mnet M COUNTDOWN",
-       "views": 4197007,
+       "views": 4197090,
        "id": "fyioZj6Acf0"
       }
      ]
     },
     {
      "song": "BOY",
-     "views": 135547742,
+     "views": 135549862,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 130052081,
+       "views": 130054164,
        "id": "JSAfPh1A25E"
       },
       {
        "title": "Special Performance Video",
-       "views": 5495661,
+       "views": 5495698,
        "id": "EKHd0OgwabY"
       }
      ]
     },
     {
      "song": "사랑해 (I LOVE YOU)",
-     "views": 135519743,
+     "views": 135522869,
      "n": 3,
      "parts": [
       {
        "title": "M/V",
-       "views": 122412872,
+       "views": 122415776,
        "id": "_hFarg-Obuc"
       },
       {
        "title": "Special Performance Video",
-       "views": 8590706,
+       "views": 8590861,
        "id": "g2i5hKKMaS0"
       },
       {
        "title": "M/V versi Japanese",
-       "views": 4516165,
+       "views": 4516232,
        "id": "oLstWoMF4Pc"
       }
      ]
     },
     {
      "song": "HELLO",
-     "views": 109430987,
+     "views": 109434583,
      "n": 4,
      "parts": [
       {
        "title": "M/V",
-       "views": 97366891,
+       "views": 97370195,
        "id": "aPd9exmH17o"
       },
       {
        "title": "Special Performance Video",
-       "views": 5909681,
+       "views": 5909846,
        "id": "nDhIZIGz0xo"
       },
       {
        "title": "Panggung comeback Mnet M COUNTDOWN",
-       "views": 3756217,
+       "views": 3756290,
        "id": "Y-D5r7U7nUs"
       },
       {
        "title": "M/V versi Japanese",
-       "views": 2398198,
+       "views": 2398252,
        "id": "v3SQVaG7ej0"
       }
      ]
     },
     {
      "song": "음 (MMM)",
-     "views": 90783112,
+     "views": 90785084,
      "n": 3,
      "parts": [
       {
        "title": "M/V",
-       "views": 72867962,
+       "views": 72869528,
        "id": "RjbNMogQw8s"
       },
       {
        "title": "Dance Performance Video (SPACE SET ver.)",
-       "views": 9061968,
+       "views": 9062126,
        "id": "GCPK6u39ZK0"
       },
       {
        "title": "Dance Performance Video (HALLOWEEN ver.)",
-       "views": 8853182,
+       "views": 8853430,
        "id": "HBzzYDSDI-U"
       }
      ]
     },
     {
      "song": "MY TREASURE",
-     "views": 55016781,
+     "views": 55017850,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 55016781,
+       "views": 55017850,
        "id": "p9LLoijPQfg"
       }
      ]
     },
     {
      "song": "BEAUTIFUL",
-     "views": 32486929,
+     "views": 32488122,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 32486929,
+       "views": 32488122,
        "id": "UKXeico0yeI"
       }
      ]
     },
     {
      "song": "VolKno",
-     "views": 26613860,
+     "views": 26614327,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 26613860,
+       "views": 26614327,
        "id": "Dbs3l_ZJR6o"
       }
      ]
     },
     {
      "song": "MOVE (T5)",
-     "views": 71162444,
+     "views": 71164386,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 71162444,
+       "views": 71164386,
        "id": "IR8gXjm507Y"
       }
      ]
     },
     {
      "song": "BONA BONA",
-     "views": 75998928,
+     "views": 76000646,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 75998928,
+       "views": 76000646,
        "id": "gxeyC1cPJsA"
       }
      ]
     },
     {
      "song": "KING KONG",
-     "views": 78588008,
+     "views": 78589983,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 68523713,
+       "views": 68525328,
        "id": "RiLdxgHYzU8"
       },
       {
        "title": "Dance Performance Video",
-       "views": 10064295,
+       "views": 10064655,
        "id": "GC0FRaUlsNQ"
       }
      ]
     },
     {
      "song": "LAST NIGHT",
-     "views": 82920336,
+     "views": 82923208,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 63883552,
+       "views": 63885644,
        "id": "eBrvBlnhR9c"
       },
       {
        "title": "Dance Performance Video",
-       "views": 19036784,
+       "views": 19037564,
        "id": "1662wSi7nes"
       }
      ]
     },
     {
      "song": "YELLOW",
-     "views": 109759389,
+     "views": 109768030,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 83034403,
+       "views": 83041216,
        "id": "R55VGD7aYUI"
       },
       {
        "title": "Dance Performance Video",
-       "views": 26724986,
+       "views": 26726814,
        "id": "bQN4aoknQg4"
       }
      ]
     },
     {
      "song": "PARADISE",
-     "views": 107768236,
+     "views": 107772211,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 78309661,
+       "views": 78312057,
        "id": "gZNQs3jA7aE"
       },
       {
        "title": "Dance Performance Video",
-       "views": 29458575,
+       "views": 29460154,
        "id": "9v32bIz4WGs"
       }
      ]
     },
     {
      "song": "EVERYTHING",
-     "views": 33384894,
+     "views": 33385899,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 33384894,
+       "views": 33385899,
        "id": "KcW1_wI6rsc"
       }
      ]
     },
     {
      "song": "IF I",
-     "views": 169716652,
+     "views": 169729601,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 127089729,
+       "views": 127100967,
        "id": "QERKD90hG98"
       },
       {
        "title": "Dance Performance Video",
-       "views": 42626923,
+       "views": 42628634,
        "id": "WL5PnZkZ7oM"
       }
      ]
     },
     {
      "song": "난리나 (NALLY-NA) (HYUNHAYO)",
-     "views": 87152017,
+     "views": 87154449,
      "n": 2,
      "parts": [
       {
        "title": "M/V",
-       "views": 58060709,
+       "views": 58062455,
        "id": "GCedXwbwMfQ"
       },
       {
        "title": "Dance Performance Video",
-       "views": 29091308,
+       "views": 29091994,
        "id": "vW-FVdrv_8Q"
       }
      ]
     },
     {
      "song": "SHOCK",
-     "views": 112881105,
+     "views": 112903889,
      "n": 1,
      "parts": [
       {
        "title": "M/V",
-       "views": 112881105,
+       "views": 112903889,
        "id": "u_hpZueWI9g"
       }
      ]
     },
     {
      "song": "B.O.M.B (kaboom ver.)",
-     "views": 84753161,
+     "views": 84755895,
      "n": 2,
      "parts": [
       {
        "title": "Dance Performance Video",
-       "views": 48893284,
+       "views": 48895161,
        "id": "uxmzwbGpH30"
       },
       {
        "title": "Dance Performance Video",
-       "views": 35859877,
+       "views": 35860734,
        "id": "ehOVBOAtxU4"
       }
      ]
     },
     {
      "song": "DANGER",
-     "views": 30856326,
+     "views": 30858478,
      "n": 1,
      "parts": [
       {
        "title": "Dance Performance Video",
-       "views": 30856326,
+       "views": 30858478,
        "id": "DIxRlfHq9Fo"
       }
      ]
     },
     {
      "song": "NOW FOREVER",
-     "views": 32422948,
+     "views": 32424626,
      "n": 1,
      "parts": [
       {
        "title": "Dance Performance Video",
-       "views": 32422948,
+       "views": 32424626,
        "id": "-3NRu9GB8zs"
       }
      ]
     },
     {
      "song": "DARARI (REMIX)",
-     "views": 65440092,
+     "views": 65441965,
      "n": 1,
      "parts": [
       {
        "title": "Exclusive Performance Video",
-       "views": 65440092,
+       "views": 65441965,
        "id": "4bBczzrciP0"
       }
      ]
