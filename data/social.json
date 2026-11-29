@@ -23,6 +23,12 @@
       "f": 10519660,
       "approx": false,
       "src": "manual"
+     },
+     {
+      "t": 1795947650,
+      "f": 10519660,
+      "approx": false,
+      "src": "manual"
      }
     ]
    },
@@ -44,6 +50,12 @@
      },
      {
       "t": 1795871284,
+      "f": 1000000,
+      "approx": true,
+      "src": "manual"
+     },
+     {
+      "t": 1795947650,
       "f": 1000000,
       "approx": true,
       "src": "manual"
@@ -71,6 +83,12 @@
       "f": 14600000,
       "approx": true,
       "src": "manual"
+     },
+     {
+      "t": 1795947650,
+      "f": 14600000,
+      "approx": true,
+      "src": "manual"
      }
     ]
    },
@@ -93,6 +111,12 @@
      },
      {
       "t": 1795871284,
+      "f": 3000000,
+      "approx": true,
+      "src": "manual"
+     },
+     {
+      "t": 1795947650,
       "f": 3000000,
       "approx": true,
       "src": "manual"
@@ -122,6 +146,12 @@
       "f": 7056770,
       "approx": false,
       "src": "manual"
+     },
+     {
+      "t": 1795947650,
+      "f": 7056770,
+      "approx": false,
+      "src": "manual"
      }
     ]
    },
@@ -146,6 +176,12 @@
       "f": 2400000,
       "approx": true,
       "src": "manual"
+     },
+     {
+      "t": 1795947650,
+      "f": 2400000,
+      "approx": true,
+      "src": "manual"
      }
     ]
    },
@@ -167,6 +203,12 @@
      },
      {
       "t": 1795871284,
+      "f": 8600000,
+      "approx": true,
+      "src": "manual"
+     },
+     {
+      "t": 1795947650,
       "f": 8600000,
       "approx": true,
       "src": "manual"
@@ -195,10 +237,16 @@
       "f": 3000000,
       "approx": true,
       "src": "manual"
+     },
+     {
+      "t": 1795947650,
+      "f": 3000000,
+      "approx": true,
+      "src": "manual"
      }
     ]
    }
   }
  },
- "updated": 1795899315
+ "updated": 1795947650
 }
