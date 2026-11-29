@@ -1,6 +1,6 @@
 {
- "asOf": "29 Nov, 19:20 KST",
- "captured": 1795947616,
+ "asOf": "30 Nov, 04:13 KST",
+ "captured": 1795979608,
  "source": "Kanal YouTube Mnet — unggahan panggung [#2025MAMA] (Shorts tidak dihitung); ringkasan total per artis mengikuti mama-2025.mirekapps.com",
  "venue": "Kai Tak Stadium, Hong Kong · 28–29 November 2025",
  "days": [
@@ -16,7 +16,7 @@
  "facts": {
   "acts": 29,
   "videos": 71,
-  "views": 225892568
+  "views": 226052486
  },
  "meta": {
   "artists": 30,
@@ -30,7 +30,7 @@
    "day": 1,
    "order": 1,
    "gorder": 1,
-   "views": 597750,
+   "views": 597966,
    "stage": "현묵(現墨) Ink Becoming Flesh",
    "focus": "",
    "key": "bumsup",
@@ -38,7 +38,7 @@
     {
      "id": "PRE29F1Wtw8",
      "title": "Full stage · ‘현묵(現墨) Ink Becoming Flesh’",
-     "views": 597750,
+     "views": 597966,
      "dur": "3:59",
      "full": true
     }
@@ -50,7 +50,7 @@
    "day": 1,
    "order": 2,
    "gorder": 2,
-   "views": 4616242,
+   "views": 4620056,
    "stage": "WISH to Hearts with Hearts2Hearts",
    "focus": "",
    "key": "nctwish",
@@ -58,21 +58,21 @@
     {
      "id": "flZpm8Iub_Y",
      "title": "FOCUS (MAMA ver.) + COLOR (MAMA ver.)",
-     "views": 4017407,
+     "views": 4020957,
      "dur": "9:15",
      "full": false
     },
     {
      "id": "KCuy-e66o9E",
      "title": "WISH to Hearts",
-     "views": 272054,
+     "views": 272111,
      "dur": "1:39",
      "full": false
     },
     {
      "id": "GJpLTyIgUb4",
      "title": "COLOR (MAMA ver.)",
-     "views": 326781,
+     "views": 326988,
      "dur": "3:33",
      "full": false
     }
@@ -84,7 +84,7 @@
    "day": 1,
    "order": 3,
    "gorder": 3,
-   "views": 1386592,
+   "views": 1386897,
    "stage": "WISH to Hearts",
    "focus": "",
    "key": "hearts2hearts",
@@ -92,7 +92,7 @@
     {
      "id": "Og_rtpHBcSw",
      "title": "Full stage · ‘WISH to Hearts’",
-     "views": 1386592,
+     "views": 1386897,
      "dur": "3:38",
      "full": true
     }
@@ -104,7 +104,7 @@
    "day": 1,
    "order": 4,
    "gorder": 4,
-   "views": 2646816,
+   "views": 2647467,
    "stage": "Flip The Coin with MEOVV",
    "focus": "",
    "key": "tws",
@@ -112,14 +112,14 @@
     {
      "id": "Q3AOPTTW71s",
      "title": "Full stage · ‘Flip The Coin’",
-     "views": 2042995,
+     "views": 2043417,
      "dur": "9:29",
      "full": true
     },
     {
      "id": "lOW9Q7cRMr0",
      "title": "OVERDRIVE (Mad Water ver.)",
-     "views": 603821,
+     "views": 604050,
      "dur": "4:53",
      "full": false
     }
@@ -131,7 +131,7 @@
    "day": 1,
    "order": 5,
    "gorder": 5,
-   "views": 2267133,
+   "views": 2267932,
    "stage": "Flip The Coin",
    "focus": "",
    "key": "meovv",
@@ -139,7 +139,7 @@
     {
      "id": "BAhjxc07dhc",
      "title": "Full stage · ‘Flip The Coin’",
-     "views": 2267133,
+     "views": 2267932,
      "dur": "4:30",
      "full": true
     }
@@ -151,7 +151,7 @@
    "day": 1,
    "order": 6,
    "gorder": 6,
-   "views": 21861156,
+   "views": 21878745,
    "stage": "MONSTER’s NIGHT LIVE",
    "focus": "babymonster",
    "key": "babymonster",
@@ -159,21 +159,21 @@
     {
      "id": "IOd0oJUIE8o",
      "title": "Full stage · ‘MONSTER’s NIGHT LIVE’",
-     "views": 17032508,
+     "views": 17047928,
      "dur": "6:25",
      "full": true
     },
     {
      "id": "ssZU8I9jutA",
      "title": "WE GO UP (MAMA ver.)",
-     "views": 3210431,
+     "views": 3210919,
      "dur": "4:09",
      "full": false
     },
     {
      "id": "NZN5cPEHUL0",
      "title": "DRIP (MAMA ver.)",
-     "views": 1618217,
+     "views": 1619898,
      "dur": "2:15",
      "full": false
     }
@@ -185,7 +185,7 @@
    "day": 1,
    "order": 7,
    "gorder": 7,
-   "views": 3017441,
+   "views": 3017871,
    "stage": "FIRST ACT : FORMULA",
    "focus": "",
    "key": "alphadriveone",
@@ -193,7 +193,7 @@
     {
      "id": "XnmanhwL-Xg",
      "title": "Full stage · ‘FIRST ACT : FORMULA’",
-     "views": 3017441,
+     "views": 3017871,
      "dur": "9:00",
      "full": true
     }
@@ -205,7 +205,7 @@
    "day": 1,
    "order": 8,
    "gorder": 8,
-   "views": 2923075,
+   "views": 2924588,
    "stage": "Mnet Movie Awards",
    "focus": "",
    "key": "boynextdoor",
@@ -213,28 +213,28 @@
     {
      "id": "lOqtvT1BK5I",
      "title": "Hollywood Action",
-     "views": 1434856,
+     "views": 1435840,
      "dur": "3:55",
      "full": false
     },
     {
      "id": "8cYG11S2cDQ",
      "title": "Full stage · ‘Mnet Movie Awards’",
-     "views": 1100324,
+     "views": 1100709,
      "dur": "9:48",
      "full": true
     },
     {
      "id": "uYbnlakz_Ok",
      "title": "123-78 + Live In Paris + I Feel Good + IF I SAY,I LOVE YOU",
-     "views": 224649,
+     "views": 224748,
      "dur": "5:48",
      "full": false
     },
     {
      "id": "hNj7CDYW_PQ",
      "title": "Full stage · ‘Mnet Movie Awards’ · 4K",
-     "views": 163246,
+     "views": 163291,
      "dur": "9:52",
      "full": true
     }
@@ -246,7 +246,7 @@
    "day": 1,
    "order": 9,
    "gorder": 9,
-   "views": 1447816,
+   "views": 1448397,
    "stage": "Moves in the Depth",
    "focus": "",
    "key": "yeonjun",
@@ -254,7 +254,7 @@
     {
      "id": "5cHpboFLpQI",
      "title": "Full stage · ‘Moves in the Depth’",
-     "views": 1447816,
+     "views": 1448397,
      "dur": "4:47",
      "full": true
     }
@@ -266,7 +266,7 @@
    "day": 1,
    "order": 10,
    "gorder": 10,
-   "views": 3264865,
+   "views": 3267083,
    "stage": "MAMA PALOOZA : TRAZY MODE",
    "focus": "treasure",
    "key": "treasure",
@@ -274,21 +274,21 @@
     {
      "id": "N6cd4MTKhJo",
      "title": "2025 Free + PARADISE (REMIX) + I WANT YOUR LOVE (Band ver.)",
-     "views": 2713407,
+     "views": 2715389,
      "dur": "7:43",
      "full": false
     },
     {
      "id": "VSbIe-dt4XA",
      "title": "2025 Free + PARADISE (REMIX)",
-     "views": 223608,
+     "views": 223675,
      "dur": "4:43",
      "full": false
     },
     {
      "id": "QVyqB2YFP70",
      "title": "I WANT YOUR LOVE (BAND ver.)",
-     "views": 327850,
+     "views": 328019,
      "dur": "2:55",
      "full": false
     }
@@ -300,7 +300,7 @@
    "day": 1,
    "order": 11,
    "gorder": 11,
-   "views": 2717270,
+   "views": 2718036,
    "stage": "Look at me now",
    "focus": "",
    "key": "idle",
@@ -308,7 +308,7 @@
     {
      "id": "deLly6KW97A",
      "title": "Full stage · ‘Look at me now’",
-     "views": 2717270,
+     "views": 2718036,
      "dur": "5:24",
      "full": true
     }
@@ -320,7 +320,7 @@
    "day": 1,
    "order": 12,
    "gorder": 12,
-   "views": 6038071,
+   "views": 6042513,
    "stage": "Super Junior, Assemble",
    "focus": "",
    "key": "superjunior",
@@ -328,35 +328,35 @@
     {
      "id": "F60JbMPB3x0",
      "title": "Full stage · ‘Super Junior, Assemble’",
-     "views": 2217460,
+     "views": 2218794,
      "dur": "11:25",
      "full": true
     },
     {
      "id": "G9ZSHXW1rZA",
      "title": "Express Mode",
-     "views": 173607,
+     "views": 173640,
      "dur": "3:48",
      "full": false
     },
     {
      "id": "7S73KVP8nEs",
      "title": "Mr. Simple + 미인아 (BONAMANA)",
-     "views": 385600,
+     "views": 385797,
      "dur": "4:01",
      "full": false
     },
     {
      "id": "cJ5RWZl9_lk",
      "title": "쏘리 쏘리 (Sorry, Sorry)",
-     "views": 2224217,
+     "views": 2226492,
      "dur": "3:34",
      "full": false
     },
     {
      "id": "ta6sgtclWVs",
      "title": "Full stage · ‘Super Junior, Assemble’ · 4K",
-     "views": 1037187,
+     "views": 1037790,
      "dur": "11:25",
      "full": true
     }
@@ -368,7 +368,7 @@
    "day": 1,
    "order": 13,
    "gorder": 13,
-   "views": 4531553,
+   "views": 4534187,
    "stage": "revIVE me",
    "focus": "",
    "key": "ive",
@@ -376,21 +376,21 @@
     {
      "id": "YfIdbId3bVE",
      "title": "Full stage · ‘revIVE me’",
-     "views": 3710840,
+     "views": 3713296,
      "dur": "8:00",
      "full": true
     },
     {
      "id": "Z7ed5nmLwCk",
      "title": "XOXZ",
-     "views": 353289,
+     "views": 353366,
      "dur": "3:55",
      "full": false
     },
     {
      "id": "l0Yu3RLJIfg",
      "title": "REBEL HEART",
-     "views": 467424,
+     "views": 467525,
      "dur": "4:01",
      "full": false
     }
@@ -402,7 +402,7 @@
    "day": 1,
    "order": 14,
    "gorder": 14,
-   "views": 5516378,
+   "views": 5518910,
    "stage": "Crimson Broken",
    "focus": "",
    "key": "enhypen",
@@ -410,21 +410,21 @@
     {
      "id": "MPC44YCoDKU",
      "title": "No Doubt + Bad Desire",
-     "views": 4986290,
+     "views": 4988761,
      "dur": "8:08",
      "full": false
     },
     {
      "id": "_48-0KYIfOI",
      "title": "No Doubt",
-     "views": 333826,
+     "views": 333868,
      "dur": "3:39",
      "full": false
     },
     {
      "id": "lxndEdRAX5k",
      "title": "Bad Desire (With or Without You)",
-     "views": 196262,
+     "views": 196281,
      "dur": "4:23",
      "full": false
     }
@@ -436,7 +436,7 @@
    "day": 2,
    "order": 1,
    "gorder": 15,
-   "views": 4412291,
+   "views": 4413589,
    "stage": "HEAR MY ROAR with Stray Kids, ZEROBASEONE",
    "focus": "",
    "key": "alldayproject",
@@ -444,21 +444,21 @@
     {
      "id": "-lu52WIgrr0",
      "title": "Full stage · ‘HEAR MY ROAR’",
-     "views": 259208,
+     "views": 259212,
      "dur": "10:47",
      "full": true
     },
     {
      "id": "UbBMBPv2OJQ",
      "title": "FAMOUS (MAMA ver.)",
-     "views": 3951466,
+     "views": 3952726,
      "dur": "4:02",
      "full": false
     },
     {
      "id": "yUUBs8BV5OU",
      "title": "Full stage · ‘HEAR MY ROAR’ · 4K",
-     "views": 201617,
+     "views": 201651,
      "dur": "10:50",
      "full": true
     }
@@ -470,7 +470,7 @@
    "day": 2,
    "order": 1,
    "gorder": 15.5,
-   "views": 759063,
+   "views": 759148,
    "stage": "HEAR MY ROAR",
    "focus": "",
    "guest": true,
@@ -480,21 +480,21 @@
     {
      "id": "-lu52WIgrr0",
      "title": "HEAR MY ROAR + BAD BOY + FAMOUS (MAMA ver.)",
-     "views": 259208,
+     "views": 259212,
      "dur": "10:47",
      "full": false
     },
     {
      "id": "tVcUcumtoxQ",
      "title": "HEAR MY ROAR",
-     "views": 298238,
+     "views": 298285,
      "dur": "3:02",
      "full": false
     },
     {
      "id": "yUUBs8BV5OU",
      "title": "HEAR MY ROAR + BAD BOY + FAMOUS (MAMA ver.) · 4K",
-     "views": 201617,
+     "views": 201651,
      "dur": "10:50",
      "full": false
     }
@@ -506,7 +506,7 @@
    "day": 2,
    "order": 1,
    "gorder": 15.5,
-   "views": 1725057,
+   "views": 1725179,
    "stage": "HEAR MY ROAR",
    "focus": "",
    "guest": true,
@@ -516,21 +516,21 @@
     {
      "id": "-lu52WIgrr0",
      "title": "HEAR MY ROAR + BAD BOY + FAMOUS (MAMA ver.)",
-     "views": 259208,
+     "views": 259212,
      "dur": "10:47",
      "full": false
     },
     {
      "id": "p0oDIIarW4M",
      "title": "BAD BOY",
-     "views": 1264232,
+     "views": 1264316,
      "dur": "3:20",
      "full": false
     },
     {
      "id": "yUUBs8BV5OU",
      "title": "HEAR MY ROAR + BAD BOY + FAMOUS (MAMA ver.) · 4K",
-     "views": 201617,
+     "views": 201651,
      "dur": "10:50",
      "full": false
     }
@@ -542,7 +542,7 @@
    "day": 2,
    "order": 2,
    "gorder": 16,
-   "views": 298238,
+   "views": 298285,
    "stage": "HEAR MY ROAR · Felix",
    "focus": "",
    "key": "straykids",
@@ -550,7 +550,7 @@
     {
      "id": "tVcUcumtoxQ",
      "title": "Full stage · ‘HEAR MY ROAR · Felix’",
-     "views": 298238,
+     "views": 298285,
      "dur": "3:02",
      "full": true
     }
@@ -562,7 +562,7 @@
    "day": 2,
    "order": 3,
    "gorder": 17,
-   "views": 1264232,
+   "views": 1264316,
    "stage": "HEAR MY ROAR · Sung Hanbin",
    "focus": "",
    "key": "zerobaseone",
@@ -570,7 +570,7 @@
     {
      "id": "p0oDIIarW4M",
      "title": "Full stage · ‘HEAR MY ROAR · Sung Hanbin’",
-     "views": 1264232,
+     "views": 1264316,
      "dur": "3:20",
      "full": true
     }
@@ -582,7 +582,7 @@
    "day": 2,
    "order": 4,
    "gorder": 18,
-   "views": 747536,
+   "views": 747709,
    "stage": "고백은 타이밍이라고들 하지만··· 같은 타이밍에 이러는 건 아닌 거 같습니다. with IDID",
    "focus": "",
    "key": "kickflip",
@@ -590,21 +590,21 @@
     {
      "id": "QFZsbuBKl04",
      "title": "Full stage · ‘고백은 타이밍이라고들 하지만··· 같은 타이밍에 이러는 건 아닌 거 같습니다.’",
-     "views": 378610,
+     "views": 378726,
      "dur": "7:45",
      "full": true
     },
     {
      "id": "vb65mKovg0E",
      "title": "PUSH BACK (MAMA ver.) + 처음 불러보는 노래 (2025 MAMA ver.)",
-     "views": 89275,
+     "views": 89281,
      "dur": "5:58",
      "full": false
     },
     {
      "id": "7wpIkt9exhw",
      "title": "상남자 (Boy In Luv) (원곡：방탄소년단)",
-     "views": 279651,
+     "views": 279702,
      "dur": "1:33",
      "full": false
     }
@@ -616,7 +616,7 @@
    "day": 2,
    "order": 4,
    "gorder": 18.5,
-   "views": 747536,
+   "views": 747709,
    "stage": "고백은 타이밍이라고들 하지만··· 같은 타이밍에 이러는 건 아닌 거 같습니다.",
    "focus": "",
    "guest": true,
@@ -626,21 +626,21 @@
     {
      "id": "QFZsbuBKl04",
      "title": "PUSH BACK (MAMA ver.) + 처음 불러보는 노래 (2025 MAMA ver.) + 상남자 (Boy In Luv) (원곡：방탄소년단)",
-     "views": 378610,
+     "views": 378726,
      "dur": "7:45",
      "full": false
     },
     {
      "id": "vb65mKovg0E",
      "title": "PUSH BACK (MAMA ver.) + 처음 불러보는 노래 (2025 MAMA ver.)",
-     "views": 89275,
+     "views": 89281,
      "dur": "5:58",
      "full": false
     },
     {
      "id": "7wpIkt9exhw",
      "title": "상남자 (Boy In Luv) (원곡：방탄소년단)",
-     "views": 279651,
+     "views": 279702,
      "dur": "1:33",
      "full": false
     }
@@ -652,7 +652,7 @@
    "day": 2,
    "order": 5,
    "gorder": 19,
-   "views": 22501663,
+   "views": 22518216,
    "stage": "MADE BY CORTIS",
    "focus": "",
    "key": "cortis",
@@ -660,21 +660,21 @@
     {
      "id": "koED8KSXfeo",
      "title": "Full stage · ‘MADE BY CORTIS’",
-     "views": 21402124,
+     "views": 21418538,
      "dur": "5:16",
      "full": true
     },
     {
      "id": "GLI164Dueic",
      "title": "GO!",
-     "views": 670283,
+     "views": 670324,
      "dur": "3:01",
      "full": false
     },
     {
      "id": "QYehZxCii_w",
      "title": "FaSHioN",
-     "views": 429256,
+     "views": 429354,
      "dur": "2:09",
      "full": false
     }
@@ -686,7 +686,7 @@
    "day": 2,
    "order": 6,
    "gorder": 20,
-   "views": 1024595,
+   "views": 1024685,
    "stage": "Together we're glowin'",
    "focus": "",
    "key": "ahnhyoseop",
@@ -694,14 +694,14 @@
     {
      "id": "2rUaggw_zL4",
      "title": "Full stage · Jinu's Lament",
-     "views": 922265,
+     "views": 922343,
      "dur": "2:14",
      "full": true
     },
     {
      "id": "LZcHkWKsW1Q",
      "title": "Full stage · Jinu's Lament · 4K",
-     "views": 102330,
+     "views": 102342,
      "dur": "2:13",
      "full": true
     }
@@ -713,7 +713,7 @@
    "day": 2,
    "order": 7,
    "gorder": 21,
-   "views": 86545914,
+   "views": 86614659,
    "stage": "KPop Demon Hunters · HUNTR/X (Pharita, Ahyeon, Rora)",
    "focus": "babymonster",
    "key": "babymonster-2",
@@ -721,21 +721,21 @@
     {
      "id": "3cVroylPpvg",
      "title": "Full stage · ‘KPop Demon Hunters · HUNTR/X (Pharita, Ahyeon, Rora)’",
-     "views": 49925320,
+     "views": 49969583,
      "dur": "4:16",
      "full": true
     },
     {
      "id": "dYAL9gTfsAE",
      "title": "Full stage · ‘KPop Demon Hunters · HUNTR/X (Pharita, Ahyeon, Rora)’ · 4K",
-     "views": 9931828,
+     "views": 9936619,
      "dur": "4:16",
      "full": true
     },
     {
      "id": "1TYYOw-815A",
      "title": "Golden",
-     "views": 26688766,
+     "views": 26708457,
      "dur": "3:21",
      "full": false
     }
@@ -747,7 +747,7 @@
    "day": 2,
    "order": 8,
    "gorder": 22,
-   "views": 912572,
+   "views": 912906,
    "stage": "Fortissimo Jo.1",
    "focus": "",
    "key": "jo1",
@@ -755,7 +755,7 @@
     {
      "id": "ejhXf-hV_L8",
      "title": "Full stage · ‘Fortissimo Jo.1’",
-     "views": 912572,
+     "views": 912906,
      "dur": "6:05",
      "full": true
     }
@@ -767,7 +767,7 @@
    "day": 2,
    "order": 9,
    "gorder": 23,
-   "views": 1631525,
+   "views": 1632186,
    "stage": "Not Just Pretty : Awakening",
    "focus": "",
    "key": "izna",
@@ -775,7 +775,7 @@
     {
      "id": "BzDkNJT2O98",
      "title": "Full stage · ‘Not Just Pretty : Awakening’",
-     "views": 1631525,
+     "views": 1632186,
      "dur": "5:25",
      "full": true
     }
@@ -787,7 +787,7 @@
    "day": 2,
    "order": 10,
    "gorder": 24,
-   "views": 2038104,
+   "views": 2038667,
    "stage": "1000 Stormy nights behind the FAME",
    "focus": "",
    "key": "riize",
@@ -795,21 +795,21 @@
     {
      "id": "589t8-cM0M0",
      "title": "Full stage · ‘1000 Stormy nights behind the FAME’",
-     "views": 1561201,
+     "views": 1561641,
      "dur": "8:19",
      "full": true
     },
     {
      "id": "mzyr267zEZU",
      "title": "Bag Bad Back (2025 MAMA ver.)",
-     "views": 104412,
+     "views": 104431,
      "dur": "3:52",
      "full": false
     },
     {
      "id": "xtCxkbT5uKo",
      "title": "Fame",
-     "views": 372491,
+     "views": 372595,
      "dur": "4:18",
      "full": false
     }
@@ -821,7 +821,7 @@
    "day": 2,
    "order": 11,
    "gorder": 25,
-   "views": 1900031,
+   "views": 1900871,
    "stage": "The Last Stranger",
    "focus": "",
    "key": "tomorrowxtogether",
@@ -829,14 +829,14 @@
     {
      "id": "uKkRUQRa_uQ",
      "title": "Full stage · ‘The Last Stranger’",
-     "views": 1676755,
+     "views": 1677570,
      "dur": "5:12",
      "full": true
     },
     {
      "id": "rTlaPzeEAHw",
      "title": "Full stage · ‘The Last Stranger’ · 4K",
-     "views": 223276,
+     "views": 223301,
      "dur": "5:13",
      "full": true
     }
@@ -848,7 +848,7 @@
    "day": 2,
    "order": 12,
    "gorder": 26,
-   "views": 6661917,
+   "views": 6664628,
    "stage": "MAD MUSES : Fury of Steel",
    "focus": "",
    "key": "aespa",
@@ -856,21 +856,21 @@
     {
      "id": "rMGjA5W_Qwg",
      "title": "Full stage · ‘MAD MUSES : Fury of Steel’",
-     "views": 5523981,
+     "views": 5526501,
      "dur": "9:04",
      "full": true
     },
     {
      "id": "bHUpx_rejmk",
      "title": "Dirty Work",
-     "views": 278398,
+     "views": 278465,
      "dur": "4:42",
      "full": false
     },
     {
      "id": "3sh08pOuXmk",
      "title": "Rich Man",
-     "views": 859538,
+     "views": 859662,
      "dur": "4:17",
      "full": false
     }
@@ -882,7 +882,7 @@
    "day": 2,
    "order": 13,
    "gorder": 27,
-   "views": 15162242,
+   "views": 15174494,
    "stage": "The K-POP CHAMPION",
    "focus": "",
    "key": "straykids-2",
@@ -890,35 +890,35 @@
     {
      "id": "zRYTFhPxiyA",
      "title": "Full stage · ‘The K-POP CHAMPION’",
-     "views": 11616264,
+     "views": 11627235,
      "dur": "13:30",
      "full": true
     },
     {
      "id": "KuK1jAp4GpY",
      "title": "CREED + Chk Chk Boom",
-     "views": 398287,
+     "views": 398332,
      "dur": "4:33",
      "full": false
     },
     {
      "id": "jPuUndmzHwc",
      "title": "신선놀음",
-     "views": 538332,
+     "views": 538398,
      "dur": "4:03",
      "full": false
     },
     {
      "id": "nGWxOykm86Y",
      "title": "CEREMONY (Hip Hip Version)",
-     "views": 708496,
+     "views": 709076,
      "dur": "4:49",
      "full": false
     },
     {
      "id": "AJVVSNxZ9E0",
      "title": "Full stage · ‘The K-POP CHAMPION’ · 4K",
-     "views": 1900863,
+     "views": 1901453,
      "dur": "13:33",
      "full": true
     }
@@ -930,7 +930,7 @@
    "day": 2,
    "order": 14,
    "gorder": 28,
-   "views": 16237708,
+   "views": 16254228,
    "stage": "Endlich der Übermensch! with Song So-hee",
    "focus": "",
    "key": "gdragon",
@@ -938,28 +938,28 @@
     {
      "id": "vHJ6QLccpdo",
      "title": "Full stage · ‘Endlich der Übermensch!’",
-     "views": 4757000,
+     "views": 4758710,
      "dur": "15:20",
      "full": true
     },
     {
      "id": "Etg-1VnRsoE",
      "title": "DRAMA (feat. 송소희)",
-     "views": 605763,
+     "views": 605841,
      "dur": "3:57",
      "full": false
     },
     {
      "id": "izzWfvhrLxY",
      "title": "Heartbreaker",
-     "views": 9709598,
+     "views": 9723835,
      "dur": "6:32",
      "full": false
     },
     {
      "id": "OdT5xi70G3I",
      "title": "무제(無題) (Untitled, 2025)",
-     "views": 1165347,
+     "views": 1165842,
      "dur": "4:21",
      "full": false
     }
@@ -971,7 +971,7 @@
    "day": 2,
    "order": 14,
    "gorder": 28.5,
-   "views": 5362763,
+   "views": 5364551,
    "stage": "Endlich der Übermensch!",
    "focus": "",
    "guest": true,
@@ -981,14 +981,14 @@
     {
      "id": "vHJ6QLccpdo",
      "title": "DRAMA (feat. 송소희) + Heartbreaker + 무제(無題) (Untitled, 2025)",
-     "views": 4757000,
+     "views": 4758710,
      "dur": "15:20",
      "full": false
     },
     {
      "id": "Etg-1VnRsoE",
      "title": "DRAMA (feat. 송소희)",
-     "views": 605763,
+     "views": 605841,
      "dur": "3:57",
      "full": false
     }
@@ -1000,7 +1000,7 @@
    "day": 2,
    "order": 15,
    "gorder": 29,
-   "views": 1721842,
+   "views": 1722399,
    "stage": "追尋花影 (Chase the Bloom)",
    "focus": "",
    "key": "zerobaseone-2",
@@ -1008,28 +1008,28 @@
     {
      "id": "3ncHksa6s7Y",
      "title": "Full stage · ‘追尋花影 (Chase the Bloom)’",
-     "views": 1015937,
+     "views": 1016138,
      "dur": "10:56",
      "full": true
     },
     {
      "id": "iKCXmv8u2Ro",
      "title": "Doctor! Doctor!",
-     "views": 206253,
+     "views": 206347,
      "dur": "6:08",
      "full": false
     },
     {
      "id": "W3coK8TMk-E",
      "title": "ICONIK",
-     "views": 208241,
+     "views": 208326,
      "dur": "4:49",
      "full": false
     },
     {
      "id": "1dkuofkvfkQ",
      "title": "Full stage · ‘追尋花影 (Chase the Bloom)’ · 4K",
-     "views": 291411,
+     "views": 291588,
      "dur": "10:56",
      "full": true
     }
