@@ -14,8 +14,8 @@
      "best": null
     }
    },
-   "chartDate": "2026-11-30",
-   "updated": 1796003799,
+   "chartDate": "2026-12-01",
+   "updated": 1796090261,
    "lastError": null
   },
   "genie_top200": {
@@ -31,8 +31,8 @@
      "best": null
     }
    },
-   "chartDate": "2026-11-30",
-   "updated": 1796038381,
+   "chartDate": "2026-12-01",
+   "updated": 1796090268,
    "lastError": null
   },
   "billboard_global_excl_us": {
@@ -48,9 +48,9 @@
      "best": null
     }
    },
-   "updated": 1796003801,
+   "updated": 1796090262,
    "lastError": null,
-   "chartDate": "2026-11-30"
+   "chartDate": "2026-12-01"
   },
   "bugs_day100": {
    "label": "Bugs Top 100 (harian)",
@@ -65,8 +65,8 @@
      "best": null
     }
    },
-   "updated": 1796038383,
-   "chartDate": "2026-11-30",
+   "updated": 1796090271,
+   "chartDate": "2026-12-01",
    "lastError": null
   },
   "spotify_global_200": {
@@ -82,10 +82,10 @@
      "best": null
     }
    },
-   "chartDate": "2026-11-28",
-   "updated": 1796038385,
+   "chartDate": "2026-11-29",
+   "updated": 1796090273,
    "lastError": null
   }
  },
- "updated": 1796038385
+ "updated": 1796090273
 }

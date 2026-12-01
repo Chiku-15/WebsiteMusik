@@ -5,8 +5,8 @@
   "spotifyId": "1SIocsqdEefUTE6XKGUiVS",
   "color": "#ff4d6d",
   "image": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747eed59dfba0a93af631a6654",
-  "monthlyListeners": 7493872,
-  "mlDelta": -48838,
+  "monthlyListeners": 7446350,
+  "mlDelta": -47522,
   "followers": 9459627,
   "totalStreams": 2628417037,
   "dailyStreams": 3040436,
@@ -321,6 +321,13 @@
     "daily": 3040436,
     "ml": 7493872,
     "f": 9459627
+   },
+   {
+    "t": 1796090228,
+    "total": 2628417037,
+    "daily": 3040436,
+    "ml": 7446350,
+    "f": 9459627
    }
   ],
   "openUrl": "https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS"
@@ -331,7 +338,7 @@
   "spotifyId": "3KonOYiLsU53m4yT7gNotP",
   "color": "#38bdf8",
   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174946efd7262fe76ff1f08e776",
-  "monthlyListeners": 1900000,
+  "monthlyListeners": 2000000,
   "mlDelta": null,
   "mlApprox": true,
   "followers": 3955050,
@@ -919,6 +926,13 @@
     "total": 1741838113,
     "daily": 662553,
     "ml": 1900000,
+    "f": 3955050
+   },
+   {
+    "t": 1796090239,
+    "total": 1741838113,
+    "daily": 662553,
+    "ml": 2000000,
     "f": 3955050
    }
   ],
