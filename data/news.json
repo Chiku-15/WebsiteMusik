@@ -2,6 +2,14 @@
  "_info": "Berita terbaru yang menyebut BABYMONSTER/TREASURE, dari RSS Soompi, Koreaboo, dan tag Kbizoom per artis. Dedupe per tautan, maksimum 60 entri. Setiap entri menyertakan thumbnail gambar bila tersedia di feed (enclosure/media:content/img artikel).",
  "items": [
   {
+   "t": 1796225586,
+   "title": "BABYMONSTER Announces New 2027 Tour Stops And Encore Concerts For “CHOOM”",
+   "link": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+   "desc": "",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03003136/BABYMONSTER.jpeg",
+   "source": "Soompi"
+  },
+  {
    "t": 1794709092,
    "title": "TREASURE’s “SHOCK” Becomes Their Fastest MV To Hit 100 Million Views",
    "link": "https://www.soompi.com/article/1887010wpp/treasures-shock-becomes-their-fastest-mv-to-hit-100-million-views",
@@ -162,5 +170,5 @@
    "img": "https://cdn.kbizoom.com/media/2026/04/24015831/treasure-paradise-lyrics.webp"
   }
  ],
- "updated": 1796152448
+ "updated": 1796226189
 }
