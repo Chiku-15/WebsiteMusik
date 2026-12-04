@@ -4,7 +4,7 @@
   "name": "BABYMONSTER",
   "spotifyId": "1SIocsqdEefUTE6XKGUiVS",
   "color": "#ff4d6d",
-  "image": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747eed59dfba0a93af631a6654",
+  "image": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747eed59dfba0a93af631a6654",
   "monthlyListeners": 7319727,
   "mlDelta": -17822,
   "followers": 9459627,
@@ -344,7 +344,7 @@
     "f": 9459627
    },
    {
-    "t": 1796377335,
+    "t": 1796411072,
     "total": 2640530459,
     "daily": 3028337,
     "ml": 7319727,
@@ -363,9 +363,9 @@
   "mlDelta": null,
   "mlApprox": true,
   "followers": 3955050,
-  "totalStreams": 1741838113,
-  "dailyStreams": 662553,
-  "trackCount": 161,
+  "totalStreams": 1747437142,
+  "dailyStreams": 599601,
+  "trackCount": 163,
   "history": [
    {
     "t": 1597464000,
@@ -971,9 +971,9 @@
     "f": 3955050
    },
    {
-    "t": 1796377343,
-    "total": 1741838113,
-    "daily": 662553,
+    "t": 1796411079,
+    "total": 1747437142,
+    "daily": 599601,
     "ml": 2000000,
     "f": 3955050
    }

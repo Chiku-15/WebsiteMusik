@@ -32,8 +32,8 @@
     }
    },
    "chartDate": "2026-12-04",
-   "updated": 1796377372,
-   "lastError": null
+   "updated": 1796411107,
+   "lastError": "baris Genie terbaca 0"
   },
   "billboard_global_excl_us": {
    "label": "Billboard Global Excl. US",
@@ -65,8 +65,8 @@
      "best": null
     }
    },
-   "updated": 1796377377,
-   "chartDate": "2026-12-04",
+   "updated": 1796411111,
+   "chartDate": "2026-12-05",
    "lastError": null
   },
   "spotify_global_200": {
@@ -83,9 +83,9 @@
     }
    },
    "chartDate": "2026-12-02",
-   "updated": 1796377379,
+   "updated": 1796411114,
    "lastError": null
   }
  },
- "updated": 1796377379
+ "updated": 1796411114
 }
