@@ -5,8 +5,8 @@
   "spotifyId": "1SIocsqdEefUTE6XKGUiVS",
   "color": "#ff4d6d",
   "image": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747eed59dfba0a93af631a6654",
-  "monthlyListeners": 7337549,
-  "mlDelta": -56869,
+  "monthlyListeners": 7319727,
+  "mlDelta": -17822,
   "followers": 9459627,
   "totalStreams": 2640530459,
   "dailyStreams": 3028337,
@@ -341,6 +341,13 @@
     "total": 2640530459,
     "daily": 3028337,
     "ml": 7337549,
+    "f": 9459627
+   },
+   {
+    "t": 1796377335,
+    "total": 2640530459,
+    "daily": 3028337,
+    "ml": 7319727,
     "f": 9459627
    }
   ],
@@ -958,6 +965,13 @@
    },
    {
     "t": 1796321465,
+    "total": 1741838113,
+    "daily": 662553,
+    "ml": 2000000,
+    "f": 3955050
+   },
+   {
+    "t": 1796377343,
     "total": 1741838113,
     "daily": 662553,
     "ml": 2000000,
