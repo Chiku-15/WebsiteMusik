@@ -14,8 +14,8 @@
      "best": null
     }
    },
-   "chartDate": "2026-12-04",
-   "updated": 1796377366,
+   "chartDate": "2026-12-05",
+   "updated": 1796435376,
    "lastError": null
   },
   "genie_top200": {
@@ -31,9 +31,9 @@
      "best": null
     }
    },
-   "chartDate": "2026-12-04",
-   "updated": 1796411107,
-   "lastError": "baris Genie terbaca 0"
+   "chartDate": "2026-12-05",
+   "updated": 1796435384,
+   "lastError": null
   },
   "billboard_global_excl_us": {
    "label": "Billboard Global Excl. US",
@@ -48,9 +48,9 @@
      "best": null
     }
    },
-   "updated": 1796377367,
+   "updated": 1796435377,
    "lastError": null,
-   "chartDate": "2026-12-04"
+   "chartDate": "2026-12-05"
   },
   "bugs_day100": {
    "label": "Bugs Top 100 (harian)",
@@ -65,7 +65,7 @@
      "best": null
     }
    },
-   "updated": 1796411111,
+   "updated": 1796435389,
    "chartDate": "2026-12-05",
    "lastError": null
   },
@@ -82,10 +82,10 @@
      "best": null
     }
    },
-   "chartDate": "2026-12-02",
-   "updated": 1796411114,
+   "chartDate": "2026-12-03",
+   "updated": 1796435391,
    "lastError": null
   }
  },
- "updated": 1796411114
+ "updated": 1796435391
 }
